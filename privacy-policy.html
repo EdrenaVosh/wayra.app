@@ -41,7 +41,7 @@
     <header>
       <a href="index.html">← Wayra</a>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: April 25, 2026</p>
+      <p class="meta">Last updated: December 23, 2026</p>
     </header>
 
     <div class="highlight">
@@ -62,6 +62,7 @@
     <ul>
       <li>Trip destinations, dates, and itinerary items</li>
       <li>Packing lists and luggage contents</li>
+      <li>Text notes you add to a trip</li>
       <li>Travel documents you upload (PDFs, images)</li>
     </ul>
 
@@ -72,12 +73,13 @@
       <li>Device type and operating system (collected by third-party services)</li>
       <li>Account identifiers (Supabase user ID, RevenueCat customer ID) used to link your account across sessions and manage your subscription</li>
       <li>Device identifiers collected by RevenueCat for subscription management</li>
+      <li>IP address, used to limit the number of AI route requests and prevent abuse</li>
     </ul>
 
     <h2>2. How We Use Your Information</h2>
     <ul>
       <li><strong>Provide the service</strong> — store and sync your trips across sessions</li>
-      <li><strong>AI route generation</strong> — your destination and dates are sent to Google Gemini API to generate travel itineraries</li>
+      <li><strong>AI route generation</strong> — your destination, dates, selected preferences, and app language are sent to Google Gemini API to generate travel itineraries</li>
       <li><strong>Subscriptions</strong> — manage your plan and billing through the App Store and RevenueCat</li>
       <li><strong>Authentication</strong> — verify your identity and keep your account secure</li>
     </ul>
@@ -95,7 +97,7 @@
     <p>If you choose to sign in with Google, Google provides us with your email address and name. We do not receive your Google account password. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
 
     <h3>Google Gemini API</h3>
-    <p>When you generate an AI travel route, your trip destination, dates, and preferences are sent to Google's Gemini API to produce the itinerary. We do not send any personally identifiable information. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
+    <p>When you generate an AI travel route, your trip destination, dates, preferences, and app language are sent to Google's Gemini API to produce the itinerary. We do not send your name, email address, or account identifiers. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
 
     <h3>RevenueCat</h3>
     <p>We use RevenueCat to manage in-app subscriptions and purchases. RevenueCat may collect purchase history and device identifiers. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></p>
@@ -116,9 +118,10 @@
     <p>We retain your data for as long as your account is active. If you delete your account, all of your data is permanently deleted within 24 hours, including:</p>
     <ul>
       <li>Your account and profile</li>
-      <li>All trips, itinerary items, and packing lists</li>
+      <li>All trips, itinerary items, packing lists, and notes</li>
       <li>All uploaded documents and photos</li>
     </ul>
+    <p>To prevent abuse of the free AI limits, we keep a one-way hash of your sign-in identifier together with the number of AI routes used. It does not contain your name, email address, or travel data.</p>
 
     <h2>6. Your Rights</h2>
     <p>You have the right to:</p>
